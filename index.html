@@ -3,29 +3,33 @@
 <head>
 <link rel="shortcut icon" href="liens/Lien/Favicon.png">
   <meta content="text/html; charset=ISO-8859-1" http-equiv="content-type">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Liens Utile</title>
-<style>
-img {
-  transition: transform 0.3s ease; /* animation fluide */
-}
-
-img:hover {
-  transform: scale(1.2); /* zoom à 120% */
-}
-</style>
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
 </head>
 <body>
+
+<div class="site-topbar">
+  <a class="site-topbar__home" href="#" data-popover-close>&#127968; Accueil</a>
+  <form class="site-search" action="https://www.google.com/search" method="GET" target="_blank">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M21 21l-4.35-4.35m1.35-5.15a7 7 0 11-14 0 7 7 0 0114 0z" stroke="#5f6368" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <input type="text" name="q" placeholder="Rechercher sur Google" aria-label="Rechercher sur Google">
+    <button type="submit">OK</button>
+  </form>
+  <a class="site-topbar__apps" href="#popover-google" data-popover-target="popover-google" title="Applis Google"><img src="liens/Google/Google_Favicon_2025.svg.png" alt="Applis Google"></a>
+</div>
+
 <table
  style="width: 70%;text-align: auto;margin-left: auto;margin-right: auto;background-color: white;" cellpadding="5" cellspacing="20">
   <tbody>
-</td>
-    </tr>
-<td style="text-align: center;" colspan="6" rowspan="1"><a href="Google.html" target="_blank"><img alt="Aplis Google" src="liens/Aplis%20google.png" style="border: 0px solid ; width: 150x; height: 20px;"></a></td>
     <tr>
-<td style="text-align: center;"><a href="IUT.html"><img style="border: 0px solid ; width: 180px; height: 91px;" alt="GOOGLE" src="liens/IUT/polytech_logo.jpg"></a></td>
+<td style="text-align: center;"><a href="#popover-iut" data-popover-target="popover-iut"><img style="border: 0px solid ; width: 180px; height: 91px;" alt="GOOGLE" src="liens/IUT/polytech_logo.jpg"></a></td>
 <td style="text-align: center;"><a href="https://www.labanquepostale.fr" target="_blank"><img style="border: 0px solid ; width: 115px; height: 115px;" alt="Webmail" src="liens/Lien/logo-la-banque-postale.svg"></a><br>
 <td style="text-align: center;"><a href="https://mon-compte-client.enedis.fr/hub" target="_blank"><img style="border: 0px solid ; width: 160px; height: 62px;" alt="Enedis" src="https://mon-compte.enedis.fr/auth/XUI/themes/enedis/images/enedis-blue-green.svg"></a></td>
-<td style="text-align: center;"><a href="M%C3%A9t%C3%A9o.html" target="_blank"><img style="border: 0px solid ; width: 160px; height: 62px;" alt="Météo" src="liens/Lien/logo_programme-11-eeb5ef-0@1x.webp"></a></td>
+<td style="text-align: center;"><a href="#popover-meteo" data-popover-target="popover-meteo"><img style="border: 0px solid ; width: 160px; height: 62px;" alt="Météo" src="liens/Lien/logo_programme-11-eeb5ef-0@1x.webp"></a></td>
 <td style="text-align: center;"><a href="https://www.google.com/calendar?tab=week&authuser=0" target="_blank"><img style="border: 0px solid ; width: 110px; height: 110px;" alt="AG" src="liens/Google/Google_Calendar_icon_(2026).svg"></a></td>
 <td style="text-align: center;"><a href="https://www.ancestry.fr/"target="_blank="><img style="border: 0px solid ; width: 200px; height: 80px;" alt="info BOX" src="liens/Lien/Ancestry-logo.png"></a></td>
     </tr>
@@ -53,7 +57,7 @@ img:hover {
 <td style="text-align: center;"><a href="https://www.fnac.com/"target="_blank="><img style="border: 0px solid ; width: 300px; height: 150px;" alt="COS" src="liens/Lien/fnac.svg"></a></td>
      </tr>
     <tr>
-<td style="text-align: center;" colspan="7" rowspan="1"><a href="lienspapa.html"><img style="border-radius: 15px; border: 0px solid ; width: 700px; height: 10px;" alt="Cites Papa" src="liens/Lien/3514.png"></a></td>
+<td style="text-align: center;" colspan="7" rowspan="1"><a href="#popover-lienspapa" data-popover-target="popover-lienspapa"><img style="border: 0px solid ; width: 700px; height: 10px;" alt="Cites Papa" src="liens/Lien/3514.png"></a></td>
 </tr>
      <tr>
      <tr>
@@ -67,9 +71,202 @@ img:hover {
   </tbody>
 </table>
 <br>
+
+<!-- ===== Popover : IUT ===== -->
+<div class="popover-overlay" id="popover-iut">
+  <div class="popover-box">
+    <div class="popover-box__bar"><button type="button" class="popover-box__close" data-popover-close aria-label="Fermer">&times;</button></div>
+    <div class="popover-box__content">
+<table
+ style="width: 50%; text-align: left; margin-left: auto; margin-right: auto;"cellpadding="5" cellspacing="5">
+  <tbody>
+     <td style="text-align: center;"><a href="https://mon-espace.izly.fr/" target="_blank"><img style="width: 160px; height: 160px;" alt="MGEN" src="liens/IUT/izly.png"></a></td>
+     <td style="text-align: center;"><a href="https://ent.univ-orleans.fr/" target="_blank"><img src="liens/IUT/portal_logo.png" alt="Acad&eacute;mie" style="width: 280px; height: 80px;"></a></td>
+     <td style="text-align: center;" colspan="2" rowspan="1"><a href="https://www.messervices.etudiant.gouv.fr/"target="_blank="><img style="width: 700px; height: 130px;" alt="Facebook" src="liens/ent/messervices.etudiant.gouv.fr.JPG"></a></td>
+     <td style="text-align: center;"><a href="https://aderead.univ-orleans.fr/direct/myplanning.jsp"target="_blank"><img style="width: 120px; height: 102px;" alt="MGEN" src="liens/IUT/emploi-du-temps.png"></a></td>
+</tr>
+     <td style="text-align: center;"><a href="https://partage.univ-orleans.fr/"target="_blank"><img style="width: 120px; height: 120px;" alt="MGEN" src="liens/IUT/mails.png"></a></td>
+     <td style="text-align: center;"><a href="https://espace-client.logemloiret.fr/cas_espclientPRO/login?service=https://espace-client.logemloiret.fr/espclient/index.php/accueil-non-connecte&server=1" target="_blank"><img src="liens/IUT/logemloiret.jpg" alt="Acad&eacute;mie" style="width: 256px; height: 150px;"></a></td>
+     <td style="text-align: center;"><a href="https://extranet.polytech.univ-orleans.fr/default.aspx"target="_blank="><img style="width: 170px; height: 140px;" alt="Polytech intranet" src="liens/IUT/polytech.jpg"></a></td>
+     <td style="text-align: center;"><a href="https://cfa-univ.ymag.cloud/"target="_blank="><img style="width: 230px; height: 150px;" alt="Facebook" src="https://www.cfa-univ.fr/wp-content/uploads/2016/07/CFAUniversites-QUADRI.png"></a></td>
+     <td style="text-align: center;"><a href="https://portail.cfai-centre.net/netypareo/index.php"target="_blank"><img style="width: 100px; height: 100px;" alt="MGEN" src="liens/IUT/uimm.jpg"></a></td>
+     </tbody>
+</tr>
+<td style="text-align: center;" colspan="2" rowspan="2"><a href="https://celene.univ-orleans.fr/my/" target="_blank"><img style="width: 300px; height: 300px;" alt="MGEN" src="liens/IUT/celene.png"></a></td>
+     <td style="text-align: center;"><a href="https://connect.caf.fr/"target="_blank="><img style="width: 160px; height: 160px;" alt="Facebook" src="liens/IUT/CAF.gif"></a></td>
+     <td style="text-align: center;" colspan="2" rowspan="1"><a href="https://mobilijeune.actionlogement.fr/#"target="_blank="><img style="width: 350px; height: 70px;" alt="MGEN" src="liens/IUT/action-logement-logo.png"></a></td>
+</tr>
+     <td style="text-align: center;"><a href="#popover-optinrj" data-popover-target="popover-optinrj"><img style="width: 140px; height: 140px;" alt="Facebook" src="liens/IUT/OptiNRJ.png"></a></td>
+     <td style="text-align: center;"><a href="https://espaceclient.axa.fr/"target="_blank="><img style="width: 140px; height: 140px;" alt="AXA" src="https://upload.wikimedia.org/wikipedia/commons/9/94/AXA_Logo.svg"></a></td>
+     <td style="text-align: center;"><button type="button" class="site-footer-btn" data-popover-close>&#11013;<span>Retour</span></button></td>
+     </tbody>
+</table>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Popover : Applis Google ===== -->
+<div class="popover-overlay" id="popover-google">
+  <div class="popover-box">
+    <div class="popover-box__bar"><button type="button" class="popover-box__close" data-popover-close aria-label="Fermer">&times;</button></div>
+    <div class="popover-box__content">
+<table style="width: 50%; text-align: left; margin-left: auto; margin-right: auto;" cellpadding="20" cellspacing="5">
+<tbody>
+<tr>
+	<td style="text-align: center;"><a href="https://myaccount.google.com/?utm_source=OGB&tab=wk&authuser=0&utm_medium=app"><img style="border: 0px solid ; width: 100px; height: 120px;" alt="mon compte" src="https://lh3.googleusercontent.com/w-eHvU8bYVf5dWUwIVo1AbuEBYYrvaYwwjFbs3rM74auMeyTpL3Bp-7K2qeiLN1wzv4uRKnawZRdqtz0RxnregYYrKIW0oc6n2klL8Y"></a></td>
+	<td style="text-align: center;"><a href="https://www.google.fr/webhp?tab=ww&authuser=0"><img style="border: 0px solid ; width: 100px; height: 100px;" alt="Google" src="liens/Google/Google_Favicon_2025.svg.png"></a></td>
+	<td style="text-align: center;"><a href="https://mail.google.com/mail/?tab=wm&authuser=0"><img style="border: 0px solid ; width: 100px; height: 100px;" alt="Gmail" src="liens/Google/logo_gmail_2026q2_color_2x_web_96dp.png"></a></td>
+	<td style="text-align: center;"><a href="https://www.youtube.com/feed/subscriptions"><img src="https://lh3.googleusercontent.com/I95wjYii8vhFSSx-aSYdh2hPAMjgZkA9yjarSQoOd98COwOxkAVn_dulBcTcfbsa7Limy6IKX6G95ep6OB6y2yMLMiX0YEqFx3KQHQ=h120" alt="youtube" style="border: 0px solid ; width: 100px; height: 100px;"></a></td>
+	<td style="text-align: center;"><a href="https://play.google.com"><img style="border: 0px solid ; width: 100px; height: 100px;" alt="Google Play" src="liens/Google/Google_play.svg"></a></td>
+	<td style="text-align: center;"><a href="https://news.google.fr/nwshp?hl=fr&tab=wn&authuser=0"><img src="https://lh3.googleusercontent.com/u2XGSr0jis3w5sLeuh8UMqGHgtdqPVPi77xYhPJdMO9C41wYUue3EKPJvwp-ovAlTzt3Ux3R4Mww2HlJ31UKre8vz1Cnno-3MxvWtA=h120" alt="actualité" style="border: 0px solid ; width: 100px; height: 100px;"></a></td>
+</tr>
+<tr>
+	<td style="text-align: center;"><a href="https://drive.google.com/?tab=wo&authuser=0"><img style="border: 0px solid ; width: 100px; height: 100px;" alt="Drive" src="liens/Google/Google_Drive_icon_(2026).svg"></a></td>
+	<td style="text-align: center;"><a href="https://www.google.com/calendar?tab=wc&authuser=0"><img src="liens/Google/Google_Calendar_icon_(2026).svg" alt="agenda" style="border: 0px solid ; width: 100px; height: 100px;"></a></td>
+	<td style="text-align: center;"><a href="https://translate.google.fr/?hl=fr&tab=wT&authuser=0"><img src="https://lh3.googleusercontent.com/vNgpLTvnDUr6-QM8s4OuuESGDXs_brbGoPR-7vfwdxQI7M4MVFV0CC_Hil4qRDSp4P66ik85fdv09jKn89kDAJVknIbd6wkl0zGQJQ=h120" alt="traduction" style="border: 0px solid ; width: 100px; height: 100px;"></a></td>
+	<td style="text-align: center;"><a href="https://contacts.google.com/?hl=fr&tab=wC&authuser=0"><img src="https://lh3.googleusercontent.com/m5HIvqrNJHr2w5VXuNapBWKSx6YZTU7lIhffkIgDQU_VbpYAfkgXt2Un2ks_wzTn7vrfkyllWMLouCcOcBwfakYylBMe_9PwYm7_=h120" alt="Google contacts" style="border: 0px solid ; width: 100px; height: 100px;"></a></td>
+	<td style="text-align: center;"><a href="https://docs.google.com/forms/u/0/"><img src="liens/Google/logo_forms_2026q2_color_2x_web_96dp.png" alt="Google forms" style="border: 0px solid ; width: 100px; height: 100px;"></a></td>
+	<td style="text-align: center;"><button type="button" class="site-footer-btn" data-popover-close>&#11013;<span>Retour</span></button></td>
+</tr>
+<tr>
+	<td style="text-align: center;"><a href="https://optinrj.fr1.quickconnect.to/"><img style="border: 0px solid ; width: 100px; height: 70px;" alt="OptiNRJ" src="liens/Google/OptiNRJ-logo-quadri_sans_bande.png"></a></td>
+	<td style="text-align: center;" colspan="2" rowspan="1"><a href="https://bonninhome.fr2.quickconnect.to/"><img src="liens/Google/logo-synology-badge.svg" alt="DSM" style="border: 0px solid ; width: 100px; height: 100px;"></a></td>
+	<td style="text-align: center;" colspan="2" rowspan="1"><a href="https://bonninhome.fr2.quickconnect.to/photo"><img src="liens/Google/icone_synology_photo.png" alt="Photos" style="border: 0px solid ; width: 100px; height: 100px;"></a></td>
+	<td style="text-align: center;"><a href="https://bonninhome.fr2.quickconnect.to/drive"><img src="liens/Google/icone_synology_drive_client.png" alt="Drive" style="border: 0px solid ; width: 100px; height: 100px;"></a></td>
+</tr>
+</tbody>
+</table>
+<table style="width: 30%; text-align: left; margin-left: auto; margin-right: auto;" cellpadding="20" cellspacing="5">
+	<tbody>
+		<tr>
+			<td style="text-align: center;"><a href="https://chatgpt.com/"><img style="width: 90px; height: 90px;" alt="ChatGPT" src="liens/IA/chatgpt.svg"></a></td>
+			<td style="text-align: center;"><a href="https://claude.ai/"><img style="width: 90px; height: 90px;" alt="Claude" src="liens/IA/claude.svg"></a></td>
+			<td style="text-align: center;"><a href="https://gemini.google.com/"><img style="width: 90px; height: 90px;" alt="Gemini" src="liens/IA/gemini.svg"></a></td>
+			<td style="text-align: center;"><a href="https://www.perplexity.ai/"><img style="width: 90px; height: 90px;" alt="Perplexity" src="liens/IA/perplexity.svg"></a></td>
+			<td style="text-align: center;"><a href="https://copilot.microsoft.com/"><img style="width: 90px; height: 90px;" alt="Copilot" src="liens/IA/copilot.svg"></a></td>
+			<td style="text-align: center;"><a href="https://chat.mistral.ai/"><img style="width: 90px; height: 90px;" alt="Mistral" src="liens/IA/mistral.svg"></a></td>
+			<td style="text-align: center;"><a href="https://stitch.withgoogle.com"><img style="width: 90px; height: 26px;" alt="HuggingChat" src="liens/IA/stitch.svg"></a></td>
+			<td style="text-align: center;"><a href="https://labs.google/"><img style="width: 90px; height: 90px;" alt="HuggingChat" src="liens/IA/labs.png"></a></td>
+		</tr>
+	</tbody>
+	</table>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Popover : OptiNRJ ===== -->
+<div class="popover-overlay" id="popover-optinrj">
+  <div class="popover-box">
+    <div class="popover-box__bar"><button type="button" class="popover-box__close" data-popover-close aria-label="Fermer">&times;</button></div>
+    <div class="popover-box__content">
+<table style="width: 50%; text-align: left; margin-left: auto; margin-right: auto;"cellpadding="20" cellspacing="3">
+<tbody>
+<tr>
+	<td style="text-align: center;"><a href="https://myfiteco.com/" target="_blank"><img style="border: 0px solid ; width: 267px; height: 90px;" alt="MyFiteco" src="liens/optinrj/my_fiteco.png"></a></td>
+	<td style="text-align: center;"><a href="https://www.rexel.fr/frx/" target="_blank"><img style="border: 0px solid ; width: 251px; height: 90px;" alt="Rexel" src="liens/optinrj/rexel.webp"></a></td>
+	<td style="text-align: center;"><a href="https://www.kramp.com/" target="_blank"><img style="border: 0px solid ; width: 250px; height: 50px;" alt="Kramp" src="liens/optinrj/kramp.png"></a></td>
+</tr>
+<tr>
+	<td style="text-align: center;"><a href="https://www.gpdis.com/" target="_blank"><img style="border: 0px solid ; width: 100px; height: 100px;" alt="GPDis" src="liens/optinrj/gp_dis.png"></a></td>
+	<td style="text-align: center;"><a href="http://192.168.1.34/" target="_blank"><img style="border: 0px solid ; width: 100px; height: 100px;" alt="Caméra" src="liens/optinrj/hik_optinrj.png"></a></td>
+	<td style="text-align: center;"><a href="https://ieu.hik-partner.com/" target="_blank"><img style="border: 0px solid ; width: 100px; height: 100px;" alt="hik partner pro" src="liens/optinrj/hik_partner_pro.webp"></a></td>
+</tr>
+<td style="text-align: center;" colspan="5" rowspan="1"><button type="button" class="site-footer-btn" data-popover-close>&#11013;<span>Retour</span></button></td>
+</tbody>
+</table>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Popover : Météo ===== -->
+<div class="popover-overlay" id="popover-meteo">
+  <div class="popover-box">
+    <div class="popover-box__bar"><button type="button" class="popover-box__close" data-popover-close aria-label="Fermer">&times;</button></div>
+    <div class="popover-box__content">
+<table
+ style="width: 50%; text-align: center; margin-left: auto; margin-right: auto;"cellpadding="20" cellspacing="3">
+  <tbody>
+      <td style="text-align: center;"><a href="http://meteofrance.com/previsions-meteo-france/fougerolles/36230"><img src="liens/Lien/logo_small_0.png" alt="Meteo France Fougerolles" style="width: 150px; height: 150px;"></a></td>
+      <td style="text-align: center;"><a href="https://www.meteo60.fr/previsions-meteo-france-fougerolles-indre.html"><img src="liens/Lien/meteo60.jpg" alt="Meteo60 FOugerolles" style="width: 200px; height: 70px;"></a></td>
+      <td style="text-align: center;"><a href="https://www.windy.com/46.566/1.897?rain,45.011,1.736,6,i:pressure,m:eWLagek"><img src="liens/Lien/windy.png" alt="Meteo60 FOugerolles" style="width: 150px; height: 150px;"></a></td>
+</tr>
+      <td style="text-align: center;"><a href="https://www.meteo60.fr/radars-precipitations-pluie-france.php"><img style="width: 150px; height: 150px;" alt="Meteo France Chateauroux" src="https://www.meteo60.fr/radars/mini-radar.png"></a></td>
+      <td style="text-align: center;"><a href="https://pro.meteofrance.com/"><img src="liens/Lien/LogoMeteoFrance.png" alt="Radar" style="width: 180px; height: 70px;"></a></td>
+      <td style="text-align: center;"><a href="https://vigilance.meteofrance.fr/fr"><img src="https://webservice.meteofrance.com/files/vigilance/vignette.gif" alt="Vigilance" style="width: 150px; height: 150px;"></a></td>
+</tr>
+      <td style="text-align: center;"colspan="3" rowspan="1"><button type="button" class="site-footer-btn" data-popover-close>&#11013;<span>Retour</span></button></td>
+     </tbody>
+</table>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Popover : Gouv.fr ===== -->
+<div class="popover-overlay" id="popover-gouv">
+  <div class="popover-box">
+    <div class="popover-box__bar"><button type="button" class="popover-box__close" data-popover-close aria-label="Fermer">&times;</button></div>
+    <div class="popover-box__content">
+<table style="width: 50%; text-align: left; margin-left: auto; margin-right: auto;" border="0" cellpadding="20" cellspacing="5">
+<tbody>
+<tr>
+	<td style="text-align: center;"><a href="https://www.gouvernement.fr/"><img style="border: 0px solid ; width: 229px; height: 137px;" alt="mon compte" src="liens/Gouv/Gouvernement.png"></a></td>
+	<td style="text-align: center;"><a href="https://solidarites-sante.gouv.fr/"><img style="border: 0px solid ; width: 256px; height: 183px;" alt="Google" src="liens/Gouv/sant%C3%A9.png"></a></td>
+	<td style="text-align: center;"><a href="https://www.education.gouv.fr/"><img style="border: 0px solid ; width: 175px; height: 183px;" alt="Gmail" src="liens/Gouv/%C3%89ducation.png"></a></td>
+	<td style="text-align: center;"><a href="https://www.interieur.gouv.fr/"><img src="liens/Gouv/INT%C3%89RIEUR.png" alt="youtube" style="border: 0px solid ; width: 188px; height: 137px;"></a></td>
+	<td style="text-align: center;"><a href="https://www.culture.gouv.fr/"><img src="liens/Gouv/Culture.png" alt="google play" style="border: 0px solid ; width: 193px; height: 137px;"></a></td>
+	<td style="text-align: center;"><a href="https://agriculture.gouv.fr/"><img src="liens/Gouv/agriculture.png" alt="actualité" style="border: 0px solid ; width: 322px; height: 166px;"></a></td>
+</tr>
+<tr>
+	<td style="text-align: center;"colspan="2" rowspan="1"><a href="https://dashboard.covid19.data.gouv.fr/vue-d-ensemble?location=FRA"><img style="border: 0px solid ; width: 181px; height: 229px;" alt="Drive" src="liens/Gouv/covid19.png"></a></td>
+	<td style="text-align: center;"colspan="2" rowspan="1"><a href="https://qap.ecdc.europa.eu/public/extensions/COVID-19/COVID-19.html#global-overview-tab"><img src="liens/Gouv/logo-ecdc.png" alt="agenda" style="border: 0px solid ; width: 264px; height: 176px;"></a></td>
+	<td style="text-align: center;"colspan="2" rowspan="1"><a href="https://www.santepubliquefrance.fr/"><img src="liens/Gouv/Sante-publique-France.svg" alt="" style="border: 0px solid ; width: 227px; height: 128px;"></a></td>
+</tr>
+	<td style="text-align: center;"colspan="6" rowspan="1"><a href="https://covidtracker.fr/"><img style="border: 0px solid ; width: 400px; height: 100px;" alt="Drive" src="liens/Gouv/Covid%20tracker.png"></a></td>
+</tr>
+<tr>
+	<td style="text-align: center;" colspan="6" rowspan="1"><button type="button" class="site-footer-btn" data-popover-close>&#11013;<span>Retour</span></button></td>
+</tr>
+</tbody>
+</table>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Popover : Liens de Papa ===== -->
+<div class="popover-overlay" id="popover-lienspapa">
+  <div class="popover-box">
+    <div class="popover-box__bar"><button type="button" class="popover-box__close" data-popover-close aria-label="Fermer">&times;</button></div>
+    <div class="popover-box__content">
+<table
+ style="width: 50%; text-align: left; margin-left: auto; margin-right: auto;"
+ border="0" cellpadding="35" cellspacing="5">
+  <tbody>
+    <tr>
+      <td style="text-align: center;"><a href="https://monespaceprive.msa.fr/lfy/web/msa/espace-prive?modalId=2" target="_blank"><img style="border: 0px solid ; width: 157px; height: 80px;" alt="GOOGLE" src="liens/Lien%20papa/logo-MSA.jpg"></a></td>
+      <td style="text-align: center;"><a href="http://www.prodealcenter.fr/checkout/cart/" target="_blank"><img style="border: 0px solid ; width: 192px; height: 30px;" alt="Webmail" src="liens/Lien%20papa/Logo_Prodealcenter.png"></a><br>
+      <small><small><small><small><small>&nbsp; </small></small></small></small></small><br>
+      <td style="text-align: center;"><a href="https://espace-client-connexion.enedis.fr/auth/UI/Login?realm=particuliers&goto=http%3A%2F%2Fespace-client-particuliers.enedis.fr%2Fgroup%2Fespace-particuliers%2Fhome" target="_blank"><img src="liens/Lien/logo-enedis.png" alt="Acad&eacute;mie" style="border: 0px solid ; width: 200px; height: 85px;"></a></td>
+      <td style="text-align: center;"><a href="https://www.telepac.agriculture.gouv.fr" target="_blank"><img style="border: 0px solid ; width: 160px; height: 62px;" alt="Conseil g&eacute;n&eacute;ral" src="liens/Lien%20papa/telepac.jpg"></a></td>
+      <td style="text-align: center;"><a href="http://www.caf.fr/" target="_blank"><img style="border: 0px solid ; width: 100px; height: 136px;" alt="Coll&egrave;ge G SAND" src="liens/Lien%20papa/caf_indre.jpg"></a></td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"><a href="https://www.fmbv.fr/"target="_blank="><img style="border: 0px solid ; width: 180px; height: 100px;" alt="CDI" src="liens/Lien%20papa/LOGO_V2_FMBV.png"></a></td>
+      <td style="text-align: center;" colspan="3" rowspan="1"><a href="http://www.google.fr" target="_blank"><img style="border: 0px solid ; width: 500px; height: 150px;" alt="Envole" src="liens/Lien/Google.png"></a></td>
+      <td style="text-align: center;"><a href="http://interbev-cvl.normabev.fr/consultation_abattages/index.php" target="_blank"><img style="border: 0px solid ; width: 170px; height: 81px;" alt="EOLE" src="liens/Lien%20papa/interbev_centrevaldeloire.png"></a></td>
+    </tr>
+    <tr>
+      <td style="text-align: center;"><a href="https://www.credit-agricole.fr/"><img style="border: 0px solid ; width: 120px; height: 81px;" alt="EOLE" src="liens/Lien%20papa/Cr%C3%A9dit_Agricole.svg.png"></a></td>
+      <td style="text-align: center;"><a href="https://www.groupama.fr/" target="_blank"><img src="liens/Lien/GROUPAMA.jpg" width="200" height="70"></td>
+      <td style="text-align: center;" colspan="2" rowspan="1"><a href="https://www.axereal.pro/coop/" target="_blank"><img src="liens/Lien%20papa/alliance-negoce.svg" width="420" height="100"></td>
+      <td style="text-align: center;"><a href="https://www.gdma36.fr/"target="_blank="><img style="border: 0px solid ; width: 170px; height: 100px;" alt="info BOX" src="liens/Lien%20papa/logo.jpg"></a></td>
+    </tr>
+    <tr>
+      <td style="text-align: center;" colspan="5" rowspan="1"><button type="button" class="site-footer-btn" data-popover-close>&#11013;<span>Retour</span></button></td>
+  </tbody>
+</table>
+    </div>
+  </div>
+</div>
+
 </body>
 </html>
-
-
-
-
