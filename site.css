@@ -149,7 +149,7 @@ td a:hover img {
 }
 
 .popover-box {
-  width: min(1800px, 96vw);
+  width: min(1400px, 96vw);
   height: min(820px, 92vh);
   background: #ffffff;
   border: 1px solid var(--border);
@@ -183,7 +183,6 @@ td a:hover img {
 
 .popover-box__content {
   flex: 1;
-  overflow: auto;
   padding: 16px;
 }
 
